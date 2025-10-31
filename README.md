@@ -53,6 +53,7 @@
 - [essass](https://github.com/fayismahmood/sassEs/): A plugin to transform SASS files to CSS files.
 - [esbuild-plugin-cache](https://github.com/dalcib/esbuild-plugin-cache): A plugin to cache http/https modules.
 - [esbuild-plugin-flow](https://github.com/dalcib/esbuild-plugin-flow): A plugin to strip types for Flow files using flow-remove-types package.
+- [esbuild-plugin-emit-decorator-metadata](https://github.com/YevheniiYusenkov/esbuild-plugin-emit-decorator-metadata): A plugin for esbuild to process the tsconfig setting "emitDecoratorMetadata": true.
 - [vite-esbuild-typescript-checker](https://github.com/time4dev/vite-esbuild-typescript-checker) - Fast type checker (TypeScript, Vue SFC, etc.) Based on the webpack 5 plugin (fork-ts-checker-webpack-plugin).
 
 ## Templates
