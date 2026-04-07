@@ -4,6 +4,7 @@
 
 [esbuild](https://github.com/evanw/esbuild) is a super fast JavaScript bundler written in Go.
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for esbuild bundler workflow orchestration, automated build pipeline management, and multi-agent coordination. MIT licensed.
 ## Reading
 
 - [How does esbuild transform TypeScript?](https://github.com/evanw/esbuild/issues/101#issuecomment-626239597): Like babel, esbuild treats types as whitespaces and remove them from output code.
